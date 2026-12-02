@@ -278,9 +278,20 @@ ${alternateLocales.map((ogLocale) => `  <meta property="og:locale:alternate" con
       <div class="hero-system">
         <div class="hero-diagram" aria-hidden="true">
           <div class="system-grid"></div><div class="orbit o1"></div><div class="orbit o2"></div>
-          <div class="joint j1"><i></i></div><div class="link l1"></div>
-          <div class="joint j2"><i></i></div><div class="link l2"></div>
-          <div class="effector"><i></i><i></i><i></i></div>
+          <svg class="robot-arm" viewBox="0 0 640 640" preserveAspectRatio="xMidYMid meet" focusable="false">
+            <rect class="arm-plinth" x="70" y="548" width="200" height="22" rx="4"/>
+            <path class="arm-body" d="M110 548 L130 486 H210 L230 548 Z"/>
+            <g transform="rotate(-58 170 470)"><rect class="arm-body" x="150" y="440" width="270" height="60" rx="30"/></g>
+            <g transform="rotate(-14 313 241)"><rect class="arm-body" x="293" y="217" width="215" height="48" rx="24"/></g>
+            <g transform="translate(508 191) rotate(-20)">
+              <rect class="arm-body" x="-14" y="14" width="28" height="22"/><rect class="arm-body" x="-34" y="34" width="68" height="20" rx="4"/>
+              <path class="arm-finger" d="M-32 54 h12 v46 l-6 10 h-6 z"/>
+              <path class="arm-finger" d="M32 54 h-12 v46 l6 10 h6 z"/>
+            </g>
+            <circle class="arm-joint" cx="170" cy="470" r="44"/><circle class="arm-joint-ring" cx="170" cy="470" r="24"/>
+            <circle class="arm-joint" cx="313" cy="241" r="38"/><circle class="arm-joint-ring" cx="313" cy="241" r="20"/>
+            <circle class="arm-joint arm-joint-sm" cx="508" cy="191" r="24"/><circle class="arm-hub" cx="508" cy="191" r="7"/>
+          </svg>
           <span class="telemetry t1">${escapeHtml(t.hero.telemetryJoint)}</span>
           <span class="telemetry t2">${escapeHtml(t.hero.telemetryControl)}</span>
           <span class="telemetry t3">${escapeHtml(t.hero.telemetryState)}</span>

@@ -798,6 +798,56 @@ img {
   transform: rotate(-18deg);
 }
 
+.robot-arm {
+  position: absolute;
+  inset: 4% 6% 6% 2%;
+  z-index: 2;
+  width: 92%;
+  height: 90%;
+  overflow: visible;
+}
+
+[dir="rtl"] .robot-arm {
+  transform: scaleX(-1);
+}
+
+.arm-plinth {
+  fill: var(--line-strong);
+}
+
+.arm-body,
+.arm-finger {
+  fill: var(--surface);
+  stroke: var(--line-strong);
+  stroke-width: 2;
+}
+
+.arm-finger {
+  fill: var(--surface-soft);
+}
+
+.arm-joint {
+  fill: var(--blue);
+  stroke: var(--surface-soft);
+  stroke-width: 12;
+  paint-order: stroke;
+}
+
+.arm-joint-sm {
+  stroke-width: 8;
+}
+
+.arm-joint-ring {
+  fill: none;
+  stroke: var(--surface);
+  stroke-width: 2;
+  stroke-dasharray: 5 5;
+}
+
+.arm-hub {
+  fill: var(--surface);
+}
+
 .telemetry {
   position: absolute;
   padding: 0.4rem;
@@ -813,7 +863,7 @@ img {
 
 .t2 {
   inset-inline-end: 8%;
-  inset-block-start: 42%;
+  inset-block-start: 26%;
   color: var(--orange-text);
 }
 
@@ -1610,6 +1660,10 @@ html[data-theme="contrast"] .hero-portrait-frame::after {
     display: none;
   }
 
+  .t2 {
+    inset-block-start: 6%;
+  }
+
   .language-menu ul,
   .appearance-panel {
     inset-block-start: calc(100% + 0.6rem);
@@ -1650,7 +1704,7 @@ html[data-motion="reduce"] *::after {
   }
 
   .status span,
-  .joint {
+  .robot-arm {
     forced-color-adjust: none;
   }
 
