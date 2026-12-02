@@ -10,7 +10,9 @@
     "projects": "Projekte",
     "experience": "Erfahrung",
     "about": "Über mich",
-    "contact": "Kontakt"
+    "contact": "Kontakt",
+    "menu": "Menü",
+    "closeMenu": "Menü schließen"
   },
   "hero": {
     "status": "Offen für Werkstudentenstellen und Forschungspositionen",
@@ -66,18 +68,29 @@
       ]
     },
     "impactAtlas": {
-      "title": "Impact Atlas \u2013 NGO-Nachrichtendienst",
+      "title": "Impact Atlas – NGO-Nachrichtendienst",
       "summary": "Ein KI-gestütztes Intelligence-Dashboard für humanitäre Organisationen mit Quellenerfassung, Priorisierung, Übersetzung und kompakten Einsatzbriefings.",
       "detail": "Im Team entwickelt für den IOM × Sprints GenAI Hackathon (erster Platz). Impact Atlas erfasst RSS-Feeds und Web-Quellen, wendet KI-gestützte Relevanzanalyse an, extrahiert Förderfristen, übersetzt Inhalte in mehrere Sprachen und erstellt Executive-Briefings für humanitäre Einsatzteams.",
       "action": "Repository ansehen",
-      "stack": ["FastAPI", "React", "OpenAI", "SQLite", "Docker"]
+      "stack": [
+        "FastAPI",
+        "React",
+        "OpenAI",
+        "SQLite",
+        "Docker"
+      ]
     },
     "quantumFinance": {
       "title": "Quantenbasierte Portfolioentscheidungen",
       "summary": "Ein regelkonformes Quantenmodell für transparente Keep-, Switch- oder Review-Entscheidungen bei wechselnden Annahmen.",
       "detail": "Mit Jonas Sandelmann und dem Finance-Team für den TUM Quantum Hackathon entwickelt. Das QAOA-Modell erzwingt gültige Drei-aus-sechs-Sektorkörbe, vergleicht Anlegerprofile und behauptet keinen Quantenvorteil.",
       "action": "Repository ansehen",
-      "stack": ["Python", "QAOA", "Quantencomputing", "Portfoliooptimierung"]
+      "stack": [
+        "Python",
+        "QAOA",
+        "Quantencomputing",
+        "Portfoliooptimierung"
+      ]
     },
     "ackermann": {
       "title": "Autonomes Ackermann-Fahrzeug",

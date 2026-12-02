@@ -10,7 +10,9 @@
     "projects": "Projects",
     "experience": "Experience",
     "about": "About",
-    "contact": "Contact"
+    "contact": "Contact",
+    "menu": "Menu",
+    "closeMenu": "Close menu"
   },
   "hero": {
     "status": "Available for working-student and research roles",
@@ -58,63 +60,111 @@
       "summary": "An autonomous multilingual travel sales agent with qualification, outcome routing and an operator dashboard.",
       "detail": "Built for the TUM.ai Makeathon HappyRobot challenge. Sofia qualifies inbound callers across four languages, extracts 14 structured lead fields, routes outcomes, schedules callbacks and connects qualification events to a secure Mission Control dashboard.",
       "action": "View repository",
-      "stack": ["HappyRobot", "Next.js", "AI Agents", "Webhooks"]
+      "stack": [
+        "HappyRobot",
+        "Next.js",
+        "AI Agents",
+        "Webhooks"
+      ]
     },
     "impactAtlas": {
-      "title": "Impact Atlas \u2013 NGO Intelligence",
+      "title": "Impact Atlas – NGO Intelligence",
       "summary": "An AI-powered intelligence dashboard for humanitarian organisations, combining source ingestion, prioritization, translation and concise operational briefings.",
-      "detail": "Team-built for the IOM \u00d7 Sprints GenAI Hackathon (first place). Impact Atlas ingests RSS feeds and web sources, applies AI-driven relevance analysis, extracts funding deadlines, translates content across languages and generates executive briefings for humanitarian response teams.",
+      "detail": "Team-built for the IOM × Sprints GenAI Hackathon (first place). Impact Atlas ingests RSS feeds and web sources, applies AI-driven relevance analysis, extracts funding deadlines, translates content across languages and generates executive briefings for humanitarian response teams.",
       "action": "View repository",
-      "stack": ["FastAPI", "React", "OpenAI", "SQLite", "Docker"]
+      "stack": [
+        "FastAPI",
+        "React",
+        "OpenAI",
+        "SQLite",
+        "Docker"
+      ]
     },
     "quantumFinance": {
       "title": "Quantum Finance Portfolio Decisions",
       "summary": "A rule-preserving quantum portfolio model for transparent keep, switch or review decisions under changing assumptions.",
       "detail": "Built with Jonas Sandelmann and the Finance track team for the TUM Quantum Hackathon. The QAOA model enforces valid three-of-six sector baskets, compares investor profiles and makes no claim of quantum advantage.",
       "action": "View repository",
-      "stack": ["Python", "QAOA", "Quantum Computing", "Portfolio Optimisation"]
+      "stack": [
+        "Python",
+        "QAOA",
+        "Quantum Computing",
+        "Portfolio Optimisation"
+      ]
     },
     "ackermann": {
       "title": "Autonomous Ackermann Vehicle",
       "summary": "A ROS-based autonomous vehicle combining localization, path tracking and embedded actuation.",
       "detail": "Implemented pure-pursuit lateral control and proportional velocity control using IMU and encoder feedback. Iterated the steering mechanism to connect simulation with a working Ackermann platform.",
       "action": "View details",
-      "stack": ["ROS", "Gazebo", "Raspberry Pi", "IMU", "Pure Pursuit"]
+      "stack": [
+        "ROS",
+        "Gazebo",
+        "Raspberry Pi",
+        "IMU",
+        "Pure Pursuit"
+      ]
     },
     "abs": {
       "title": "Linear MPC for EV Anti-lock Braking",
       "summary": "Constrained predictive control for wheel-slip regulation during electric-vehicle braking.",
       "detail": "Bachelor thesis covering longitudinal vehicle and wheel dynamics, tyre-slip behaviour, controller constraints and braking performance under changing road conditions.",
       "action": "View details",
-      "stack": ["MATLAB", "Simulink", "MPC", "Vehicle Dynamics"]
+      "stack": [
+        "MATLAB",
+        "Simulink",
+        "MPC",
+        "Vehicle Dynamics"
+      ]
     },
     "manipulator": {
       "title": "Multi-Manipulator Pick & Place",
       "summary": "Two coordinated manipulators, a conveyor and vision-based object tracking.",
       "detail": "Built a coordinated workcell with two arms and a conveyor. Camera tracking and ArUco markers provided object identification and localization.",
       "action": "View details",
-      "stack": ["Robotics", "ArUco", "Computer Vision", "Trajectory Planning"]
+      "stack": [
+        "Robotics",
+        "ArUco",
+        "Computer Vision",
+        "Trajectory Planning"
+      ]
     },
     "tensegrity": {
       "title": "Tensegrity Rolling Robot",
       "summary": "Cable-actuated locomotion through controlled deformation of a tensegrity structure.",
       "detail": "Explored how cable actuation and structural deformation generate rolling locomotion in a lightweight compliant robotic structure at ARAtronics.",
       "action": "View details",
-      "stack": ["Tensegrity", "Mechanical Design", "Control", "Prototyping"]
+      "stack": [
+        "Tensegrity",
+        "Mechanical Design",
+        "Control",
+        "Prototyping"
+      ]
     },
     "irrigation": {
       "title": "Autonomous Center-Pivot Irrigation",
       "summary": "Distributed sensing and moisture-driven control for precision irrigation.",
       "detail": "Integrated four microcontrollers, soil-moisture sensing, PWM actuation, remote monitoring and a safety model into an autonomous irrigation prototype.",
       "action": "View details",
-      "stack": ["Microcontrollers", "PWM", "Sensors", "Remote UI", "Safety ML"]
+      "stack": [
+        "Microcontrollers",
+        "PWM",
+        "Sensors",
+        "Remote UI",
+        "Safety ML"
+      ]
     },
     "connectFour": {
       "title": "Connect Four AI Agent",
       "summary": "A game-playing agent designed around search, evaluation and adversarial decision-making.",
       "detail": "Developed an AI opponent for Connect Four, translating game state into tactical decisions through adversarial search and board evaluation.",
       "action": "View details",
-      "stack": ["Python", "Algorithms", "Game AI", "Search"]
+      "stack": [
+        "Python",
+        "Algorithms",
+        "Game AI",
+        "Search"
+      ]
     }
   },
   "career": {
@@ -188,7 +238,12 @@
     "portraitAlt": "Portrait of Ahmed Othman",
     "paragraphOne": "I work at the boundary between autonomy software and physical machines: sensing, control, embedded execution, mechanical integration and testing.",
     "paragraphTwo": "My industrial background adds a reliability-first perspective. I care about systems that survive noisy sensors, imperfect hardware and real operating constraints, not just clean simulations.",
-    "principles": ["01 / MODEL", "02 / BUILD", "03 / TEST", "04 / ITERATE"]
+    "principles": [
+      "01 / MODEL",
+      "02 / BUILD",
+      "03 / TEST",
+      "04 / ITERATE"
+    ]
   },
   "footer": {
     "eyebrow": "LET'S BUILD SOMETHING PHYSICAL",
@@ -214,10 +269,19 @@
     "languageLabel": "Language",
     "selectLanguage": "Select language",
     "currentLanguage": "Current language: {language}",
-    "languages": {"en": "English", "de": "Deutsch", "ar": "العربية"},
+    "languages": {
+      "en": "English",
+      "de": "Deutsch",
+      "ar": "العربية"
+    },
     "appearanceLabel": "Appearance",
     "selectAppearance": "Select appearance",
-    "themes": {"system": "System", "light": "Light", "dark": "Dark", "highContrast": "High contrast"},
+    "themes": {
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark",
+      "highContrast": "High contrast"
+    },
     "largeText": "Larger text",
     "largeTextDescription": "Increase text size for easier reading.",
     "reducedMotion": "Reduce motion",

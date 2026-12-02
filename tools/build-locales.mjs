@@ -74,7 +74,7 @@ ${links}
 function renderAppearanceMenu(t) {
   return `<details class="tool-menu appearance-menu">
           <summary id="appearance-summary" aria-controls="appearance-options">
-            <span class="display-icon tool-badge" aria-hidden="true">◐</span>
+            <span class="display-icon tool-badge" aria-hidden="true"><svg viewBox="0 0 16 16" width="16" height="16" focusable="false"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor"/></svg></span>
             <span class="summary-label">${escapeHtml(t.accessibility.appearanceLabel)}</span>
             <svg class="chevron" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="m3.5 6 4.5 4 4.5-4" /></svg>
           </summary>
@@ -248,7 +248,8 @@ ${alternateLocales.map((ogLocale) => `  <meta property="og:locale:alternate" con
   <a class="skip-link" href="#main-content">${escapeHtml(t.accessibility.skipToContent)}</a>
   <header class="site-header">
     <a class="monogram" href="${config.path}" aria-label="${escapeHtml(t.nav.homeLabel)}">AO</a>
-    <nav aria-label="${escapeHtml(t.nav.label)}">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-open-label="${escapeHtml(t.nav.menu)}" data-close-label="${escapeHtml(t.nav.closeMenu)}" aria-label="${escapeHtml(t.nav.menu)}"><span class="nav-toggle-bars" aria-hidden="true"><i></i><i></i></span><span class="nav-toggle-text">${escapeHtml(t.nav.menu)}</span></button>
+    <nav id="site-nav" aria-label="${escapeHtml(t.nav.label)}">
       <a href="#projects">${escapeHtml(t.nav.projects)}</a>
       <a href="#experience">${escapeHtml(t.nav.experience)}</a>
       <a href="#about">${escapeHtml(t.nav.about)}</a>
@@ -285,7 +286,7 @@ ${alternateLocales.map((ogLocale) => `  <meta property="og:locale:alternate" con
           <span class="telemetry t3">${escapeHtml(t.hero.telemetryState)}</span>
         </div>
         <div class="hero-portrait-frame">
-          <img class="profile-portrait" src="/assets/ahmed-othman-portrait.webp?v=${assetVersions["assets/ahmed-othman-portrait.webp"]}" alt="${escapeHtml(t.about.portraitAlt)}" width="1254" height="1254" decoding="async" fetchpriority="high">
+          <img class="profile-portrait" src="/assets/ahmed-othman-portrait.webp?v=${assetVersions["assets/ahmed-othman-portrait.webp"]}" alt="${escapeHtml(t.about.portraitAlt)}" width="720" height="720" decoding="async" fetchpriority="high">
         </div>
       </div>
     </section>

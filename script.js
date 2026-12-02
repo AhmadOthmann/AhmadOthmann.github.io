@@ -1,6 +1,23 @@
 "use strict";
 
 (() => {
+  const header = document.querySelector(".site-header");
+  const navToggle = document.querySelector(".nav-toggle");
+  if (header && navToggle) {
+    const setNav = (open) => {
+      header.classList.toggle("nav-open", open);
+      navToggle.setAttribute("aria-expanded", String(open));
+      navToggle.setAttribute("aria-label", open ? navToggle.dataset.closeLabel : navToggle.dataset.openLabel);
+    };
+    navToggle.addEventListener("click", () => setNav(!header.classList.contains("nav-open")));
+    header.querySelectorAll("nav a").forEach((link) => link.addEventListener("click", () => setNav(false)));
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && header.classList.contains("nav-open")) {
+        setNav(false);
+        navToggle.focus();
+      }
+    });
+  }
   const root = document.documentElement;
   const themeColor = document.querySelector('meta[name="theme-color"]');
   const systemDark = window.matchMedia("(prefers-color-scheme: dark)");
