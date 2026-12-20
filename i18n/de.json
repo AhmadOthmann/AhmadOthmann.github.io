@@ -92,6 +92,18 @@
         "Portfoliooptimierung"
       ]
     },
+    "planarManipulator": {
+      "title": "Dynamik und Regelung eines 3-DOF-Manipulators",
+      "summary": "Simulink-Studie eines planaren Dreigelenkarms mit Gelenk-, kartesischer Impedanz- und kontaktbewusster Regelung.",
+      "detail": "TUM-Kursprojekt (IN2308). Simulation der Starrkörperdynamik mit Reibung, danach Schwerkraftkompensation, Gelenk-PD- und Doppeldiagonalisierungsregelung, kartesische Impedanzregelung, ein Impulsbeobachter zur Schätzung von Wandkontaktmomenten sowie Newton- und Gradienten-Inverskinematik mit Singularitätsanalyse.",
+      "action": "Repository ansehen",
+      "stack": [
+        "MATLAB",
+        "Simulink",
+        "Impedanzregelung",
+        "Inverse Kinematik"
+      ]
+    },
     "ackermann": {
       "title": "Autonomes Ackermann-Fahrzeug",
       "summary": "Ein ROS-basiertes autonomes Fahrzeug, das Lokalisierung, Pfadverfolgung und eingebettete Aktorsteuerung kombiniert.",

@@ -16,6 +16,7 @@ const projectDefinitions = [
   { key: "atlas", category: "ai", code: "AI-07", image: "/assets/project-logos/sofia-atlas-compass.webp", repo: "https://github.com/AhmadOthmann/Sofia-Atlas-Travel" },
   { key: "impactAtlas", category: "ai", code: "AI-08", image: "/assets/project-logos/impact-atlas-ngo.webp", repo: "https://github.com/AhmadOthmann/ngo-intelligence-dashboard" },
   { key: "quantumFinance", category: "ai", code: "AI-09", image: "/assets/project-logos/quantum-finance.webp", repo: "https://github.com/jonas221101/quantum-hackathon-finance" },
+  { key: "planarManipulator", category: "control", code: "CTL-10", image: "/assets/project-logos/planar-3dof-manipulator.webp", repo: "https://github.com/AhmadOthmann/IN2308-3dof-manipulator" },
   { key: "ackermann", category: "robotics", code: "ROB-01", image: "/assets/project-logos/ackermann-vehicle.webp" },
   { key: "abs", category: "control", code: "CTL-02", image: "/assets/project-logos/ev-abs-mpc.webp" },
   { key: "manipulator", category: "robotics", code: "ROB-03", image: "/assets/project-logos/multi-manipulator.webp" },

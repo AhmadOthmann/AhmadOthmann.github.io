@@ -92,6 +92,18 @@
         "Portfolio Optimisation"
       ]
     },
+    "planarManipulator": {
+      "title": "3-DOF Manipulator Dynamics and Control",
+      "summary": "Simulink study of a planar three-link arm with joint, Cartesian impedance and contact-aware control.",
+      "detail": "TUM course project (IN2308). Simulated the rigid-body dynamics with friction, then built gravity compensation, joint PD and double-diagonalization control, Cartesian impedance control, a momentum observer that estimates wall-contact torques, and Newton and gradient inverse kinematics with a singularity analysis.",
+      "action": "View repository",
+      "stack": [
+        "MATLAB",
+        "Simulink",
+        "Impedance Control",
+        "Inverse Kinematics"
+      ]
+    },
     "ackermann": {
       "title": "Autonomous Ackermann Vehicle",
       "summary": "A ROS-based autonomous vehicle combining localization, path tracking and embedded actuation.",
