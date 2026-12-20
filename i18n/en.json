@@ -36,7 +36,14 @@
     "robotics": "Robotics",
     "control": "Control",
     "ai": "AI",
-    "embedded": "Embedded"
+    "embedded": "Embedded",
+    "descriptions": {
+      "all": "Every project. A project is listed under each area it covers.",
+      "robotics": "Complete robot systems: mechanism, kinematics, sensing and motion.",
+      "control": "Controller design and analysis: dynamic models, feedback laws and tuning.",
+      "ai": "AI agents, search and learning that make decisions from data.",
+      "embedded": "Onboard hardware and firmware: microcontrollers, sensors and actuators."
+    }
   },
   "sections": {
     "projects": {

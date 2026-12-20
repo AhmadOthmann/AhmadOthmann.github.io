@@ -38,9 +38,9 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <script src="/theme-init.js?v=b5e477ce3568"></script>
-  <link rel="stylesheet" href="/styles.css?v=71de311c8c36">
+  <link rel="stylesheet" href="/styles.css?v=72919ac8eab5">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://ahmadothmann.github.io/ar/#profile-page","url":"https://ahmadothmann.github.io/ar/","name":"ملف Ahmed Othman الهندسي","description":"ملف أعمال Ahmed Othman في الروبوتات والأنظمة ذاتية التشغيل والتحكم والأنظمة المضمنة.","inLanguage":"ar","mainEntity":{"@type":"Person","@id":"https://ahmadothmann.github.io/#ahmed-othman","name":"Ahmed Othman","url":"https://ahmadothmann.github.io/","jobTitle":"مهندس ميكاترونكس / روبوتات","sameAs":["https://github.com/AhmadOthmann","https://www.linkedin.com/in/ahmedothman-"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"German University in Cairo"},{"@type":"CollegeOrUniversity","name":"German International University Berlin"}],"knowsAbout":["Robotics","Physical AI","Control systems","Embedded systems","Autonomy"]}}</script>
-  <script src="/script.js?v=0fb98a5c2d88" defer></script>
+  <script src="/script.js?v=4baa28471cbe" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">الانتقال إلى المحتوى الرئيسي</a>
@@ -145,12 +145,13 @@
       </div>
       <fieldset class="filters">
         <legend class="visually-hidden">تصفية المشاريع</legend>
-        <button type="button" data-filter="all" aria-pressed="true">الكل</button>
-        <button type="button" data-filter="robotics" aria-pressed="false">الروبوتات</button>
-        <button type="button" data-filter="control" aria-pressed="false">التحكم</button>
-        <button type="button" data-filter="ai" aria-pressed="false">الذكاء الاصطناعي</button>
-        <button type="button" data-filter="embedded" aria-pressed="false">الأنظمة المضمنة</button>
+        <button type="button" data-filter="all" data-description="جميع المشاريع. يظهر كل مشروع ضمن كل مجال يغطيه." aria-pressed="true">الكل</button>
+        <button type="button" data-filter="robotics" data-description="أنظمة روبوتية متكاملة: الآلية والكينماتيكا والاستشعار والحركة." aria-pressed="false">الروبوتات</button>
+        <button type="button" data-filter="control" data-description="تصميم المتحكمات وتحليلها: النماذج الديناميكية وقوانين التغذية الراجعة والضبط." aria-pressed="false">التحكم</button>
+        <button type="button" data-filter="ai" data-description="وكلاء ذكاء اصطناعي وخوارزميات بحث وتعلم تتخذ القرارات من البيانات." aria-pressed="false">الذكاء الاصطناعي</button>
+        <button type="button" data-filter="embedded" data-description="العتاد والبرمجيات المدمجة: المتحكمات الدقيقة والمستشعرات والمشغلات." aria-pressed="false">الأنظمة المضمنة</button>
       </fieldset>
+      <p class="filter-hint" id="filter-hint">جميع المشاريع. يظهر كل مشروع ضمن كل مجال يغطيه.</p>
       <p class="filter-status" id="filter-status" role="status" aria-live="polite"
          data-count-one="يُعرض مشروع واحد."
          data-count-many="يُعرض {count} من المشاريع.">يُعرض 10 من المشاريع.</p>
@@ -203,11 +204,11 @@
             </div>
           </details>
         </article>
-        <article class="project-card" id="project-planarManipulator" data-category="control">
+        <article class="project-card" id="project-planarManipulator" data-category="robotics control">
           <div class="project-visual has-image">
             <img src="/assets/project-logos/planar-3dof-manipulator.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
           </div>
-          <div class="card-meta"><span>CTL-10</span><span>التحكم</span></div>
+          <div class="card-meta"><span>ROB-10</span><span>الروبوتات · التحكم</span></div>
           <h3>ديناميكيات والتحكم في ذراع روبوتية بثلاث درجات حرية</h3>
           <p class="project-summary">دراسة في Simulink لذراع مستوية بثلاث وصلات، مع تحكم في المفاصل وتحكم ممانعة ديكارتي وتحكم يراعي التلامس.</p>
           <ul class="tags"><li>MATLAB</li><li>Simulink</li><li>تحكم الممانعة</li><li>الكينماتيكا العكسية</li></ul>
@@ -219,11 +220,11 @@
             </div>
           </details>
         </article>
-        <article class="project-card" id="project-ackermann" data-category="robotics">
+        <article class="project-card" id="project-ackermann" data-category="robotics control embedded">
           <div class="project-visual has-image">
             <img src="/assets/project-logos/ackermann-vehicle.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
           </div>
-          <div class="card-meta"><span>ROB-01</span><span>الروبوتات</span></div>
+          <div class="card-meta"><span>ROB-01</span><span>الروبوتات · التحكم · الأنظمة المضمنة</span></div>
           <h3>مركبة أكرمان ذاتية القيادة</h3>
           <p class="project-summary">مركبة ذاتية القيادة تعتمد ROS وتجمع بين التموضع، وتتبع المسار، والتحكم المضمن بالمشغلات.</p>
           <ul class="tags"><li>ROS</li><li>Gazebo</li><li>Raspberry Pi</li><li>IMU</li><li>Pure Pursuit</li></ul>
@@ -267,11 +268,11 @@
             </div>
           </details>
         </article>
-        <article class="project-card" id="project-tensegrity" data-category="robotics">
+        <article class="project-card" id="project-tensegrity" data-category="robotics control">
           <div class="project-visual has-image">
             <img src="/assets/project-logos/tensegrity-robot.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
           </div>
-          <div class="card-meta"><span>ROB-04</span><span>الروبوتات</span></div>
+          <div class="card-meta"><span>ROB-04</span><span>الروبوتات · التحكم</span></div>
           <h3>روبوت متدحرج ببنية Tensegrity</h3>
           <p class="project-summary">حركة مدفوعة بالكابلات عبر تشوّه مضبوط لبنية Tensegrity.</p>
           <ul class="tags"><li>Tensegrity</li><li>التصميم الميكانيكي</li><li>التحكم</li><li>النمذجة الأولية</li></ul>
@@ -283,11 +284,11 @@
             </div>
           </details>
         </article>
-        <article class="project-card" id="project-irrigation" data-category="embedded">
+        <article class="project-card" id="project-irrigation" data-category="embedded control">
           <div class="project-visual has-image">
             <img src="/assets/project-logos/autonomous-irrigation.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
           </div>
-          <div class="card-meta"><span>EMB-05</span><span>الأنظمة المضمنة</span></div>
+          <div class="card-meta"><span>EMB-05</span><span>الأنظمة المضمنة · التحكم</span></div>
           <h3>نظام ري محوري ذاتي التشغيل</h3>
           <p class="project-summary">استشعار موزع وتحكم قائم على رطوبة التربة لدعم الري الدقيق.</p>
           <ul class="tags"><li>المتحكمات الدقيقة</li><li>PWM</li><li>المستشعرات</li><li>واجهة مستخدم عن بُعد</li><li>تعلّم آلي للسلامة</li></ul>

@@ -36,7 +36,14 @@
     "robotics": "Robotik",
     "control": "Regelungstechnik",
     "ai": "KI",
-    "embedded": "Embedded Systems"
+    "embedded": "Embedded Systems",
+    "descriptions": {
+      "all": "Alle Projekte. Ein Projekt erscheint in jedem Bereich, den es abdeckt.",
+      "robotics": "Vollständige Robotersysteme: Mechanik, Kinematik, Sensorik und Bewegung.",
+      "control": "Reglerentwurf und Analyse: dynamische Modelle, Regelgesetze und Abstimmung.",
+      "ai": "KI-Agenten, Suche und Lernverfahren, die aus Daten Entscheidungen treffen.",
+      "embedded": "Hardware und Firmware an Bord: Mikrocontroller, Sensoren und Aktoren."
+    }
   },
   "sections": {
     "projects": {

@@ -13,16 +13,16 @@ const locales = {
 };
 
 const projectDefinitions = [
-  { key: "atlas", category: "ai", code: "AI-07", image: "/assets/project-logos/sofia-atlas-compass.webp", repo: "https://github.com/AhmadOthmann/Sofia-Atlas-Travel" },
-  { key: "impactAtlas", category: "ai", code: "AI-08", image: "/assets/project-logos/impact-atlas-ngo.webp", repo: "https://github.com/AhmadOthmann/ngo-intelligence-dashboard" },
-  { key: "quantumFinance", category: "ai", code: "AI-09", image: "/assets/project-logos/quantum-finance.webp", repo: "https://github.com/jonas221101/quantum-hackathon-finance" },
-  { key: "planarManipulator", category: "control", code: "CTL-10", image: "/assets/project-logos/planar-3dof-manipulator.webp", repo: "https://github.com/AhmadOthmann/IN2308-3dof-manipulator" },
-  { key: "ackermann", category: "robotics", code: "ROB-01", image: "/assets/project-logos/ackermann-vehicle.webp" },
-  { key: "abs", category: "control", code: "CTL-02", image: "/assets/project-logos/ev-abs-mpc.webp" },
-  { key: "manipulator", category: "robotics", code: "ROB-03", image: "/assets/project-logos/multi-manipulator.webp" },
-  { key: "tensegrity", category: "robotics", code: "ROB-04", image: "/assets/project-logos/tensegrity-robot.webp" },
-  { key: "irrigation", category: "embedded", code: "EMB-05", image: "/assets/project-logos/autonomous-irrigation.webp" },
-  { key: "connectFour", category: "ai", code: "AI-06", image: "/assets/project-logos/connect-four-ai.webp" }
+  { key: "atlas", categories: ["ai"], code: "AI-07", image: "/assets/project-logos/sofia-atlas-compass.webp", repo: "https://github.com/AhmadOthmann/Sofia-Atlas-Travel" },
+  { key: "impactAtlas", categories: ["ai"], code: "AI-08", image: "/assets/project-logos/impact-atlas-ngo.webp", repo: "https://github.com/AhmadOthmann/ngo-intelligence-dashboard" },
+  { key: "quantumFinance", categories: ["ai"], code: "AI-09", image: "/assets/project-logos/quantum-finance.webp", repo: "https://github.com/jonas221101/quantum-hackathon-finance" },
+  { key: "planarManipulator", categories: ["robotics", "control"], code: "ROB-10", image: "/assets/project-logos/planar-3dof-manipulator.webp", repo: "https://github.com/AhmadOthmann/IN2308-3dof-manipulator" },
+  { key: "ackermann", categories: ["robotics", "control", "embedded"], code: "ROB-01", image: "/assets/project-logos/ackermann-vehicle.webp" },
+  { key: "abs", categories: ["control"], code: "CTL-02", image: "/assets/project-logos/ev-abs-mpc.webp" },
+  { key: "manipulator", categories: ["robotics"], code: "ROB-03", image: "/assets/project-logos/multi-manipulator.webp" },
+  { key: "tensegrity", categories: ["robotics", "control"], code: "ROB-04", image: "/assets/project-logos/tensegrity-robot.webp" },
+  { key: "irrigation", categories: ["embedded", "control"], code: "EMB-05", image: "/assets/project-logos/autonomous-irrigation.webp" },
+  { key: "connectFour", categories: ["ai"], code: "AI-06", image: "/assets/project-logos/connect-four-ai.webp" }
 ];
 
 const careerGroups = [
@@ -105,17 +105,17 @@ function renderAppearanceMenu(t) {
 
 function renderProject(definition, t) {
   const project = t.projects[definition.key];
-  const category = t.filters[definition.category];
+  const categories = definition.categories.map((key) => escapeHtml(t.filters[key])).join(" · ");
   const tags = project.stack.map((tag) => `<li>${escapeHtml(tag)}</li>`).join("");
   const repository = definition.repo
     ? `<a class="repository-link" href="${definition.repo}" target="_blank" rel="noopener noreferrer">${escapeHtml(t.modal.viewRepository)} <span aria-hidden="true">↗</span><span class="visually-hidden"> (${escapeHtml(t.accessibility.externalLink)})</span></a>`
     : "";
 
-  return `        <article class="project-card" id="project-${definition.key}" data-category="${definition.category}">
+  return `        <article class="project-card" id="project-${definition.key}" data-category="${definition.categories.join(" ")}">
           <div class="project-visual has-image">
             <img src="${definition.image}" alt="" width="640" height="640" loading="lazy" decoding="async">
           </div>
-          <div class="card-meta"><span>${definition.code}</span><span>${escapeHtml(category)}</span></div>
+          <div class="card-meta"><span>${definition.code}</span><span>${categories}</span></div>
           <h3>${escapeHtml(project.title)}</h3>
           <p class="project-summary">${escapeHtml(project.summary)}</p>
           <ul class="tags">${tags}</ul>
@@ -310,12 +310,13 @@ ${alternateLocales.map((ogLocale) => `  <meta property="og:locale:alternate" con
       </div>
       <fieldset class="filters">
         <legend class="visually-hidden">${escapeHtml(t.filters.label)}</legend>
-        <button type="button" data-filter="all" aria-pressed="true">${escapeHtml(t.filters.all)}</button>
-        <button type="button" data-filter="robotics" aria-pressed="false">${escapeHtml(t.filters.robotics)}</button>
-        <button type="button" data-filter="control" aria-pressed="false">${escapeHtml(t.filters.control)}</button>
-        <button type="button" data-filter="ai" aria-pressed="false">${escapeHtml(t.filters.ai)}</button>
-        <button type="button" data-filter="embedded" aria-pressed="false">${escapeHtml(t.filters.embedded)}</button>
+        <button type="button" data-filter="all" data-description="${escapeHtml(t.filters.descriptions.all)}" aria-pressed="true">${escapeHtml(t.filters.all)}</button>
+        <button type="button" data-filter="robotics" data-description="${escapeHtml(t.filters.descriptions.robotics)}" aria-pressed="false">${escapeHtml(t.filters.robotics)}</button>
+        <button type="button" data-filter="control" data-description="${escapeHtml(t.filters.descriptions.control)}" aria-pressed="false">${escapeHtml(t.filters.control)}</button>
+        <button type="button" data-filter="ai" data-description="${escapeHtml(t.filters.descriptions.ai)}" aria-pressed="false">${escapeHtml(t.filters.ai)}</button>
+        <button type="button" data-filter="embedded" data-description="${escapeHtml(t.filters.descriptions.embedded)}" aria-pressed="false">${escapeHtml(t.filters.embedded)}</button>
       </fieldset>
+      <p class="filter-hint" id="filter-hint">${escapeHtml(t.filters.descriptions.all)}</p>
       <p class="filter-status" id="filter-status" role="status" aria-live="polite"
          data-count-one="${escapeHtml(t.accessibility.projectCountOne)}"
          data-count-many="${escapeHtml(t.accessibility.projectCountMany)}">${escapeHtml(initialCount)}</p>

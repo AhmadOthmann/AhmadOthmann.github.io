@@ -127,6 +127,7 @@
   const projectCards = [...document.querySelectorAll(".project-card")];
   const filterButtons = [...document.querySelectorAll("[data-filter]")];
   const filterStatus = document.querySelector("#filter-status");
+  const filterHint = document.querySelector("#filter-hint");
 
   function announceProjectCount(count) {
     if (!filterStatus) return;
@@ -144,11 +145,13 @@
       });
 
       projectCards.forEach((card) => {
-        const visible = filter === "all" || card.dataset.category === filter;
+        const categories = (card.dataset.category || "").split(" ");
+        const visible = filter === "all" || categories.includes(filter);
         card.hidden = !visible;
         if (visible) visibleCount += 1;
       });
 
+      if (filterHint && button.dataset.description) filterHint.textContent = button.dataset.description;
       announceProjectCount(visibleCount);
     });
   });

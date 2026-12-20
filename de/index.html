@@ -38,9 +38,9 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <script src="/theme-init.js?v=b5e477ce3568"></script>
-  <link rel="stylesheet" href="/styles.css?v=71de311c8c36">
+  <link rel="stylesheet" href="/styles.css?v=72919ac8eab5">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","@id":"https://ahmadothmann.github.io/de/#profile-page","url":"https://ahmadothmann.github.io/de/","name":"Ahmed Othman, Engineering-Portfolio","description":"Portfolio von Ahmed Othman mit Projekten aus Robotik, Autonomie, Regelungstechnik und Embedded Systems.","inLanguage":"de","mainEntity":{"@type":"Person","@id":"https://ahmadothmann.github.io/#ahmed-othman","name":"Ahmed Othman","url":"https://ahmadothmann.github.io/","jobTitle":"Ingenieur für Mechatronik / Robotik","sameAs":["https://github.com/AhmadOthmann","https://www.linkedin.com/in/ahmedothman-"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"German University in Cairo"},{"@type":"CollegeOrUniversity","name":"German International University Berlin"}],"knowsAbout":["Robotics","Physical AI","Control systems","Embedded systems","Autonomy"]}}</script>
-  <script src="/script.js?v=0fb98a5c2d88" defer></script>
+  <script src="/script.js?v=4baa28471cbe" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Zum Hauptinhalt springen</a>
@@ -145,12 +145,13 @@
       </div>
       <fieldset class="filters">
         <legend class="visually-hidden">Projekte filtern</legend>
-        <button type="button" data-filter="all" aria-pressed="true">Alle</button>
-        <button type="button" data-filter="robotics" aria-pressed="false">Robotik</button>
-        <button type="button" data-filter="control" aria-pressed="false">Regelungstechnik</button>
-        <button type="button" data-filter="ai" aria-pressed="false">KI</button>
-        <button type="button" data-filter="embedded" aria-pressed="false">Embedded Systems</button>
+        <button type="button" data-filter="all" data-description="Alle Projekte. Ein Projekt erscheint in jedem Bereich, den es abdeckt." aria-pressed="true">Alle</button>
+        <button type="button" data-filter="robotics" data-description="Vollständige Robotersysteme: Mechanik, Kinematik, Sensorik und Bewegung." aria-pressed="false">Robotik</button>
+        <button type="button" data-filter="control" data-description="Reglerentwurf und Analyse: dynamische Modelle, Regelgesetze und Abstimmung." aria-pressed="false">Regelungstechnik</button>
+        <button type="button" data-filter="ai" data-description="KI-Agenten, Suche und Lernverfahren, die aus Daten Entscheidungen treffen." aria-pressed="false">KI</button>
+        <button type="button" data-filter="embedded" data-description="Hardware und Firmware an Bord: Mikrocontroller, Sensoren und Aktoren." aria-pressed="false">Embedded Systems</button>
       </fieldset>
+      <p class="filter-hint" id="filter-hint">Alle Projekte. Ein Projekt erscheint in jedem Bereich, den es abdeckt.</p>
       <p class="filter-status" id="filter-status" role="status" aria-live="polite"
          data-count-one="1 Projekt wird angezeigt."
          data-count-many="{count} Projekte werden angezeigt.">10 Projekte werden angezeigt.</p>
@@ -203,11 +204,11 @@
             </div>
           </details>
         </article>
-        <article class="project-card" id="project-planarManipulator" data-category="control">
+        <article class="project-card" id="project-planarManipulator" data-category="robotics control">
           <div class="project-visual has-image">
             <img src="/assets/project-logos/planar-3dof-manipulator.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
           </div>
-          <div class="card-meta"><span>CTL-10</span><span>Regelungstechnik</span></div>
+          <div class="card-meta"><span>ROB-10</span><span>Robotik · Regelungstechnik</span></div>
           <h3>Dynamik und Regelung eines 3-DOF-Manipulators</h3>
           <p class="project-summary">Simulink-Studie eines planaren Dreigelenkarms mit Gelenk-, kartesischer Impedanz- und kontaktbewusster Regelung.</p>
           <ul class="tags"><li>MATLAB</li><li>Simulink</li><li>Impedanzregelung</li><li>Inverse Kinematik</li></ul>
@@ -219,11 +220,11 @@
             </div>
           </details>
         </article>
-        <article class="project-card" id="project-ackermann" data-category="robotics">
+        <article class="project-card" id="project-ackermann" data-category="robotics control embedded">
           <div class="project-visual has-image">
             <img src="/assets/project-logos/ackermann-vehicle.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
           </div>
-          <div class="card-meta"><span>ROB-01</span><span>Robotik</span></div>
+          <div class="card-meta"><span>ROB-01</span><span>Robotik · Regelungstechnik · Embedded Systems</span></div>
           <h3>Autonomes Ackermann-Fahrzeug</h3>
           <p class="project-summary">Ein ROS-basiertes autonomes Fahrzeug, das Lokalisierung, Pfadverfolgung und eingebettete Aktorsteuerung kombiniert.</p>
           <ul class="tags"><li>ROS</li><li>Gazebo</li><li>Raspberry Pi</li><li>IMU</li><li>Pure Pursuit</li></ul>
@@ -267,11 +268,11 @@
             </div>
           </details>
         </article>
-        <article class="project-card" id="project-tensegrity" data-category="robotics">
+        <article class="project-card" id="project-tensegrity" data-category="robotics control">
           <div class="project-visual has-image">
             <img src="/assets/project-logos/tensegrity-robot.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
           </div>
-          <div class="card-meta"><span>ROB-04</span><span>Robotik</span></div>
+          <div class="card-meta"><span>ROB-04</span><span>Robotik · Regelungstechnik</span></div>
           <h3>Rollender Tensegrity-Roboter</h3>
           <p class="project-summary">Seilzugaktuierte Fortbewegung durch kontrollierte Verformung einer Tensegrity-Struktur.</p>
           <ul class="tags"><li>Tensegrity</li><li>Mechanische Konstruktion</li><li>Regelungstechnik</li><li>Prototyping</li></ul>
@@ -283,11 +284,11 @@
             </div>
           </details>
         </article>
-        <article class="project-card" id="project-irrigation" data-category="embedded">
+        <article class="project-card" id="project-irrigation" data-category="embedded control">
           <div class="project-visual has-image">
             <img src="/assets/project-logos/autonomous-irrigation.webp" alt="" width="640" height="640" loading="lazy" decoding="async">
           </div>
-          <div class="card-meta"><span>EMB-05</span><span>Embedded Systems</span></div>
+          <div class="card-meta"><span>EMB-05</span><span>Embedded Systems · Regelungstechnik</span></div>
           <h3>Autonome Center-Pivot-Bewässerung</h3>
           <p class="project-summary">Verteilte Sensorik und feuchteabhängige Regelung für Präzisionsbewässerung.</p>
           <ul class="tags"><li>Mikrocontroller</li><li>PWM</li><li>Sensorik</li><li>Remote-UI</li><li>ML-Sicherheitsmodell</li></ul>
